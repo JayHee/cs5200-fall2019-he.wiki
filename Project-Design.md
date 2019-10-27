@@ -1,7 +1,7 @@
 Welcome to the cs5200-fall2019-DBP3 wiki!
 Group member: Jean Nei / Siddhesh Latkar / Jiacheng He
 
-                                            Database Project 3
+                                       Database Project 3
 # Description
 
   As an independent creator who is not affiliated with a music labels it is difficult to organize events (shows, release album, promotions) for your fans. This process is time and resource intensive and can bring up efficiency problems if a venue is over provisioned and not tuned to the popularity of the artist. Our platform hopes to bridge this gap so the creators can go back to what they do best and that’s create great content while we handle all the logistics from promoting, venue procuring, and ticketing. Our goal is to connect creators and their fans to create a streamlined one of a kind experience for an everlasting memory.

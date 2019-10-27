@@ -10,52 +10,25 @@ Group member: Jean Nei / Siddhesh Latkar / Jiacheng He
 
   Two user relationships with other users:
 
-  * Artists
-    ** Users can follow
-    ** Contracts with managers
-  * User
-    ** Follows artists
-    ** Listen to artists music
-  * Vendor employee
-    ** Contracts with manager
-    ** Can follow artist
-  * Manager
-    ** Contract with artists
-    ** Contract with vendor employees
+  * Artists: Users can follow. Contracts with managers.
+  * User: Follows artists. Listen to artists music.
+  * Vendor employee: Contracts with manager. Can follow artist.
+  * Manager: Contract with artists. Contract with vendor employees.
   
   Two user relationships with domain objects:
 
-  * Artists
-    ** Performs at an event
-    ** Favorites a venue
-  * User
-    ** Register for events
-    ** Search events
-  * Vendor employee
-    ** Search events
-    ** Request to sell services for an event  
-  * Manager
-    ** CRUD tickets
-    ** CRUD events
+  * Artists: Performs at an event. Favorites a venue.
+  * User: Register for events. Search events.
+  * Vendor employee: Search events. Request to sell services for an event.
+  * Manager: CRUD tickets. CRUD events.
  
   Two domain relationships with domain objects:
 
-  * Events
-    ** Associated with vendors
-    ** Associated with tickets
-  * Vendor
-    ** Associated with events
-    ** Associated with vendor items
-  * Ticket
-    ** Associated with an event
-    ** Associated with a venue
-  * Venue
-    ** Associated with vendors
-    ** Associated with tickets
-  * Vendor Items
-    ** Associated with events
-    ** Associated with venues
-      Some items may not be available at certain venues.
+  * Events: Associated with vendors. Associated with tickets.
+  * Vendor: Associated with events. Associated with vendor items.
+  * Ticket: Associated with an event. Associated with a venue.
+  * Venue: Associated with vendors. Associated with tickets.
+  * Vendor Items: Associated with events. Associated with venues. (Some items may not be available at certain venues.)
 
   The APIs we have chosen to use for our project are the Facebook, Instagram, and Twitter APIs. The reason we have chosen to use these three APIs is to simplify the login process into our application. Instead of having our users provision their own accounts we will just instruct them to sign up / sign in via these services. In addition to the login functionality we will use these services to source images for events hosted by our platform. This is particularly useful to show future users the events that were created on our platform and the crowds that attended them. We also hope this will entice old users to continue using our platform by showing to them how many other individuals use us as their default event platform of choice. We also plan on utilizing the SoundCloud API so creators can tie their music to event pages.
 
